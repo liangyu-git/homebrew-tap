@@ -12,7 +12,9 @@ Homebrew 7 or newer requires the explicit cask trust step. On older Homebrew ver
 
 **Apple Silicon · macOS 14 or later.** No Xcode, API key, or account sign-in is required. Open **Codex Tally** from Applications after installation; it lives in the menu bar.
 
-This preview is ad hoc signed and is not notarized by Apple. macOS may require first-launch approval in **System Settings → Privacy & Security**. The cask does not disable Gatekeeper or remove quarantine.
+This preview is ad hoc signed and is not notarized by Apple. If macOS says “Apple could not verify Codex Tally”, click **Done**, open **System Settings → Privacy & Security**, scroll to **Security**, and click **Open Anyway** for Codex Tally. Confirm opening. New preview versions may require approval again.
+
+The cask does not disable Gatekeeper or remove quarantine. No paid Apple developer account is required to use or build the app.
 
 ```sh
 brew upgrade --cask liangyu-git/tap/codex-tally

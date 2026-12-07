@@ -24,7 +24,9 @@ cask "codex-tally" do
   ]
 
   caveats <<~EOS
-    This preview is ad hoc signed and is not notarized by Apple.
-    First launch may require approval in System Settings > Privacy & Security.
+    This preview is not notarized by Apple.
+    If macOS blocks opening, click Done, then go to System Settings >
+    Privacy & Security and choose Open Anyway for Codex Tally.
+    New preview versions may require approval again.
   EOS
 end

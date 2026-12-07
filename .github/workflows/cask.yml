@@ -1,0 +1,28 @@
+name: Cask checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: macos-15
+    timeout-minutes: 10
+    env:
+      HOMEBREW_NO_ANALYTICS: "1"
+      HOMEBREW_NO_AUTO_UPDATE: "1"
+    steps:
+      - uses: actions/checkout@v7
+      - name: Load this tap
+        run: |
+          brew tap liangyu-git/tap "$GITHUB_WORKSPACE"
+          if brew help trust >/dev/null 2>&1; then
+            brew trust --cask liangyu-git/tap/codex-tally
+          fi
+      - name: Check cask style
+        run: brew style --cask liangyu-git/tap/codex-tally
+      - name: Verify release download and SHA-256
+        run: brew fetch --cask liangyu-git/tap/codex-tally

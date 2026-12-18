@@ -1,0 +1,34 @@
+cask "claude-account-panel" do
+  version "0.1.0"
+  sha256 "0038b0fb481b66c2f5947a15ec555cae26ed8edd0a3e6f9b645a37f9345d1cd2"
+
+  url "https://github.com/liangyu-git/claude-account-panel/releases/download/v#{version}/claude-account-panel-#{version}-macos-arm64.dmg"
+  name "Claude Account Panel"
+  desc "Menu bar control for Claude Code subscription profiles, usage and wakeups"
+  homepage "https://github.com/liangyu-git/claude-account-panel"
+
+  livecheck do
+    skip "Preview releases are updated manually"
+  end
+
+  depends_on arch: :arm64
+  depends_on formula: "python@3.13"
+  depends_on macos: :sonoma
+
+  app "Claude Account Panel.app"
+  binary "#{appdir}/Claude Account Panel.app/Contents/Resources/claude-account"
+
+  uninstall quit:   "io.github.liangyu-git.claude-account-panel",
+            script: {
+              executable: "#{HOMEBREW_PREFIX}/opt/python@3.13/bin/python3.13",
+              args:       ["#{appdir}/Claude Account Panel.app/Contents/Resources/panelctl.py", "uninstall"],
+              sudo:       false,
+            }
+
+  caveats <<~EOS
+    This preview is ad hoc signed and is not Apple notarized.
+    Use macOS Privacy & Security > Open Anyway if macOS blocks the first launch.
+    Official Claude Code must be installed separately.
+    Account profiles, conversations and private restoration records are preserved on uninstall.
+  EOS
+end

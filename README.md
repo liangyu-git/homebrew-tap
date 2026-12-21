@@ -18,7 +18,7 @@ For manual inspection commands that report an untrusted cask, run `brew trust --
 
 **Apple Silicon · macOS 14+.** Official Claude Code is required; Homebrew installs Python 3.13 automatically. No Xcode or source compilation is needed. Open **Claude Account Panel** from Applications.
 
-The first-run guide offers existing profiles, routing rules, independent wakeups and optional terminal profile labels while preserving custom status lines.
+The first-run guide offers existing profiles, routing rules, independent wakeups and optional terminal profile labels while preserving custom status lines. In Rules, enable ranked return, drag accounts into order 1, 2, 3…, then Save & apply. Each recovered higher rank is selected after fresh quota confirmation and the return cooldown.
 
 The preview is ad hoc signed, without Apple notarization. If macOS blocks the first launch, use **System Settings → Privacy & Security → Open Anyway** for this app before using the app or its command line. The cask preserves Gatekeeper and quarantine.
 
@@ -29,7 +29,7 @@ brew uninstall --cask claude-account-panel
 
 Uninstall restores this app's owned Claude connection settings and stops its own background jobs. Login profiles, conversations and private restoration records are preserved. No `zap` stanza removes those records.
 
-[English / 繁體中文 documentation](https://github.com/liangyu-git/claude-account-panel) · [Preview release](https://github.com/liangyu-git/claude-account-panel/releases/tag/v0.2.3)
+[English / 繁體中文 documentation](https://github.com/liangyu-git/claude-account-panel) · [Preview release](https://github.com/liangyu-git/claude-account-panel/releases/tag/v0.3.0)
 
 ## Codex Tally
 

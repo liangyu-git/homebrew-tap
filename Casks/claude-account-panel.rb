@@ -1,6 +1,6 @@
 cask "claude-account-panel" do
-  version "0.2.3"
-  sha256 "7ef0d373c229bb46d22c52faa83b671ce89641b6563801ad72f9dfc9a9c07d88"
+  version "0.3.0"
+  sha256 "dff790b252ba8e8082d3f6c264e9bcd7722c8de680bf1c2eeeffe0d55429c850"
 
   url "https://github.com/liangyu-git/claude-account-panel/releases/download/v#{version}/claude-account-panel-#{version}-macos-arm64.dmg"
   name "Claude Account Panel"

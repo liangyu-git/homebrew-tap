@@ -29,7 +29,7 @@ brew uninstall --cask claude-account-panel
 
 Uninstall restores this app's owned Claude connection settings and stops its own background jobs. Login profiles, conversations and private restoration records are preserved. No `zap` stanza removes those records.
 
-[English / 繁體中文 documentation](https://github.com/liangyu-git/claude-account-panel) · [Preview release](https://github.com/liangyu-git/claude-account-panel/releases/tag/v0.3.5)
+[English / 繁體中文 documentation](https://github.com/liangyu-git/claude-account-panel) · [Preview release](https://github.com/liangyu-git/claude-account-panel/releases/tag/v0.3.6)
 
 ## Codex Tally
 

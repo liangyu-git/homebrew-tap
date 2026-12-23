@@ -1,6 +1,6 @@
 cask "claude-account-panel" do
-  version "0.3.3"
-  sha256 "c69a2b0df554da7d903c9d88d53aca6137c09b9b508b6fe578205bad3f67adbd"
+  version "0.3.4"
+  sha256 "0072b54b7152c23f1341491fb6bc836376ddef1a4289bc59af398486b44e2c2a"
 
   url "https://github.com/liangyu-git/claude-account-panel/releases/download/v#{version}/claude-account-panel-#{version}-macos-arm64.dmg"
   name "Claude Account Panel"
@@ -21,7 +21,11 @@ cask "claude-account-panel" do
   uninstall quit:   "io.github.liangyu-git.claude-account-panel",
             script: {
               executable: "#{HOMEBREW_PREFIX}/opt/python@3.13/bin/python3.13",
-              args:       ["#{appdir}/Claude Account Panel.app/Contents/Resources/panelctl.py", "uninstall"],
+              args:       [
+                "#{appdir}/Claude Account Panel.app/Contents/Resources/panelctl.py",
+                "uninstall",
+                "--resume-on-reopen",
+              ],
               sudo:       false,
             }
 
